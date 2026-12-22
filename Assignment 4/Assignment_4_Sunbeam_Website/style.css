@@ -1,0 +1,75 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f3ff;
+    color: #333;
+}
+* { box-sizing: border-box; }
+a { color: #6552b5; text-decoration: none; }
+a:hover { text-decoration: underline; }
+.container { width: 90%; margin: auto; }
+.site-header { background: white; padding: 15px 0; border-bottom: 1px solid #ddd; }
+.nav-wrap { display: flex; align-items: center; justify-content: space-between; }
+.brand { display: flex; align-items: center; color: #42347d; font-size: 21px; font-weight: bold; }
+.brand-mark { background: #6c5bc1; color: white; padding: 9px 14px; margin-right: 10px; border-radius: 5px; }
+.brand small { display: block; font-size: 10px; }
+nav a { margin-left: 14px; color: #333; font-size: 15px; }
+nav a:hover, nav .active { color: #6955ba; }
+nav .nav-login { background: #6c5bc1; color: white; padding: 8px 15px; border-radius: 5px; }
+.hero, .page-banner { background: linear-gradient(135deg, #6874d9, #7650ad); color: white; padding: 65px 0; }
+.hero-content { max-width: 700px; }
+.hero h1 { font-size: 42px; margin: 12px 0; }
+.hero p { font-size: 18px; }
+.eyebrow { font-weight: bold; }
+.page-banner { padding: 35px 0; }
+.page-banner h1 { margin: 0 0 8px; }
+.page-banner p { margin: 0; }
+.btn, .auth-button { display: inline-block; padding: 11px 18px; border: none; border-radius: 5px; cursor: pointer; font-size: 15px; }
+.btn-primary, .auth-button { background: #6c5bc1; color: white; }
+.hero .btn-primary { background: white; color: #55449a; }
+.btn-outline { border: 1px solid white; color: white; margin-left: 8px; }
+.section, .content { padding: 35px 0; }
+.section-head { text-align: center; margin-bottom: 25px; }
+.section-head h2, .panel h2, .card h3 { color: #49398d; }
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.card, .panel, .form-card { background: white; border: 1px solid #ddd8ee; border-radius: 8px; padding: 20px; }
+.card-icon { font-size: 26px; }
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 25px; }
+.stats { background: #6754b4; color: white; padding: 22px 0; }
+.stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); text-align: center; gap: 12px; }
+.stat strong, .stat span { display: block; }
+.stat strong { font-size: 23px; }
+.course-card { padding: 0; }
+.course-top { background: #e8e3fa; padding: 15px; font-size: 28px; }
+.course-body { padding: 18px; }
+.tag { color: #6652ac; font-size: 12px; }
+.form-card { max-width: 700px; margin: auto; }
+.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.full { grid-column: 1 / -1; }
+.field { margin-bottom: 15px; }
+.field label { display: block; margin-bottom: 5px; font-size: 14px; font-weight: bold; }
+.field input, .field select, .field textarea { width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 5px; font: 14px Arial; }
+.field textarea { min-height: 100px; }
+.notice { font-size: 13px; color: #555; }
+.contact-info .card { margin-bottom: 12px; }
+.auth-page { min-height: 75vh; padding: 35px 15px; display: flex; justify-content: center; align-items: center; background: linear-gradient(135deg, #6874d9, #7650ad); }
+.auth-card { background: white; width: 100%; max-width: 410px; padding: 25px; border-radius: 10px; }
+.register-card { max-width: 440px; }
+.auth-card h1 { margin: 0 0 5px; font-size: 25px; }
+.subtitle { color: #666; font-size: 14px; }
+.auth-button { width: 100%; }
+.switch-link { text-align: center; font-size: 14px; }
+.site-footer { background: #403477; color: white; padding: 25px 0 15px; }
+.footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 20px; }
+.site-footer a { color: white; display: block; margin: 6px 0; }
+.copyright { text-align: center; border-top: 1px solid #a59acb; margin-top: 20px; padding-top: 12px; font-size: 12px; }
+@media (max-width: 800px) {
+    .nav-wrap { display: block; }
+    nav { margin-top: 15px; }
+    nav a { display: inline-block; margin: 5px; }
+    .grid, .two-col, .footer-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 550px) {
+    .grid, .two-col, .footer-grid, .form-grid, .stats-grid { grid-template-columns: 1fr; }
+    .hero h1 { font-size: 32px; }
+}
